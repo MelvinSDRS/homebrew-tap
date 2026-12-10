@@ -1,6 +1,6 @@
 cask "swiftr" do
-  version "0.1.5"
-  sha256 "7725a3a897cd58f6b3fac51abd04d44400b1a66a34720dc5619b8c140f593f55"
+  version "0.1.6"
+  sha256 "5532423657cfc0246403e8f0993c4f1fa8f5cdfbe4de1325196e4f951af5d02a"
 
   url "https://github.com/MelvinSDRS/swiftr/releases/download/v#{version}/Swiftr-#{version}.dmg"
   name "Swiftr"
