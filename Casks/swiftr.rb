@@ -1,6 +1,8 @@
+# frozen_string_literal: true
+
 cask "swiftr" do
-  version "0.1.6"
-  sha256 "5532423657cfc0246403e8f0993c4f1fa8f5cdfbe4de1325196e4f951af5d02a"
+  version "0.1.7"
+  sha256 "c13b79f0e43c7ccc8f4765d3d0de4705d96969042ba7f392ccbf1145e19ec9d7"
 
   url "https://github.com/MelvinSDRS/swiftr/releases/download/v#{version}/Swiftr-#{version}.dmg"
   name "Swiftr"
@@ -13,7 +15,7 @@ cask "swiftr" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: ">= :tahoe"
 
   app "Swiftr.app"
 
