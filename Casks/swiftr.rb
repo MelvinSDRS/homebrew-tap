@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "swiftr" do
-  version "0.1.7"
-  sha256 "c13b79f0e43c7ccc8f4765d3d0de4705d96969042ba7f392ccbf1145e19ec9d7"
+  version "0.7.5"
+  sha256 "d28bdd2447b12a47eb4279f1d012d5e542df0ad19d91455ecf1a918bf1a12991"
 
   url "https://github.com/MelvinSDRS/swiftr/releases/download/v#{version}/Swiftr-#{version}.dmg"
   name "Swiftr"
